@@ -1,0 +1,24 @@
+.git/
+00_PROJET/
+01_*/
+02_RAPPORTS/
+03_*/
+04_OUTILS/
+05_RELEASE/
+*.sav
+*.log
+*.tmp
+*.bak
+*.rollback
+*.disabled
+*.quarantine
+
+# Historical / forensic root artifacts
+2026-*.md
+IRR_*.zip
+IRR_*.txt
+NAGALTY_IRR_FR_TEST_BUILD_*.zip
+PROMPT_SECOND_OPINION.txt
+SECOND_OPINION_CORE_*.zip
+zip claude/
+IRR_*.md
