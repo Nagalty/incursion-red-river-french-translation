@@ -4,6 +4,10 @@
 
 INCURSION: Red River, BuildID de référence `26610539`. Le jeu doit rester réglé sur `English` : les fichiers JSON de la culture anglaise affichent les valeurs françaises.
 
+## Archive à télécharger
+
+`NagaltyFrenchTranslation-IRR-1.1.0-JSON.zip`
+
 ## Destination
 
 `%LOCALAPPDATA%\Test_C\Saved\Translations\en`

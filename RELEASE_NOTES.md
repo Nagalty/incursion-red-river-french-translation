@@ -4,6 +4,7 @@
 **BuildID de référence :** `26610539`
 **Culture des fichiers :** `en`
 **Langue à sélectionner dans le jeu :** `English`
+**Archive :** `NagaltyFrenchTranslation-IRR-1.1.0-JSON.zip`
 
 La V1.1.0 distribue la traduction via les JSON officiels du jeu. Elle ne nécessite ni UE4SS, ni FRTranslator, ni PAK LOCRES. Elle comprend 5 805 valeurs françaises approuvées sur 6 746 identités natives. Les 941 autres identités restent en anglais.
 

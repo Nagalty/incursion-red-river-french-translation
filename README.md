@@ -12,6 +12,8 @@ Le rapport runtime du BuildID 26610539 a comptabilisé 5 805 textes utilisés et
 
 ## Installation et retrait
 
+Archive à télécharger : `NagaltyFrenchTranslation-IRR-1.1.0-JSON.zip`.
+
 - [Installation](INSTALLATION.md)
 - [Désinstallation](DESINSTALLATION.md)
 - [Migration depuis la V1.0.0](MIGRATION_DEPUIS_V1.0.0.md)
