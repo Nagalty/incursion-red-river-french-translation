@@ -1,17 +1,27 @@
 # Historique des modifications
 
+## V1.1.1 — BuildID 26761568 — paquet JSON
+
+- Compatibilité préparée pour le BuildID 26761568.
+- Catalogue officiel passé de 6 746 à 6 798 identités dans 34 namespaces : 62 identités ajoutées, 3 sources modifiées et 10 identités supprimées.
+- Conservation de 5 800 traductions antérieures dont la source est restée strictement compatible.
+- Ajout de 19 traductions françaises approuvées et réapprobation de 3 traductions après modification de leur source.
+- Total : 5 822 valeurs françaises approuvées et 976 entrées laissées en anglais.
+- Conservation de l’architecture JSON officielle, dans la culture `en`.
+- Aucun UE4SS ni FRTranslator requis.
+- Recette groupée : menu et missions en français, Base fonctionnelle et démarrage sans crash. Cette recette ne valide pas chaque écran ni chaque texte.
+
 ## V1.1.0 — édition JSON officielle
 
-- Passage au système officiel de localisation JSON du jeu.
-- Culture utilisée : `en` ; la langue du jeu reste réglée sur `English`.
-- 5 805 valeurs françaises approuvées sur 6 746 identités natives ; 941 entrées restent vides.
+- Migration de la distribution vers les fichiers JSON officiels du jeu.
+- Culture utilisée : `en` ; langue du jeu réglée sur `English`.
+- 5 805 valeurs françaises approuvées sur 6 746 identités natives dans la version de référence.
 - UE4SS, FRTranslator et le PAK LOCRES ne sont plus requis.
-- Le PAK Welcome Operator reste un complément séparé, facultatif et non inclus.
-- Le rapport runtime du BuildID 26610539 indique 5 805 textes utilisés et aucune erreur de format ; cela ne garantit pas une couverture complète.
+- PAK Welcome Operator séparé, facultatif et non inclus.
 
 ## V1.0.0 — première version publique
 
-- Première version publique stable, distribuée avec FRTranslator et deux PAK de traduction.
-- Terminologie Base / Réserve ; traduction de Welcome Operator et des messages validés.
-- Corrections des menus, paramètres et interfaces runtime, dont `PARAMÈTRES DE LA SOURIS` et `SANS BORDURE`.
-- Les outils de diagnostic, canaries expérimentaux, sauvegardes et rapports forensiques sont restés hors du package public.
+- Première version publique stable distribuée avec FRTranslator sous UE4SS et deux PAK de traduction.
+- Terminologie Base / Réserve et traductions de Welcome Operator et de messages validés.
+- Corrections des menus, paramètres et interfaces runtime.
+- Les outils de diagnostic, canaries expérimentaux, sauvegardes et rapports internes sont restés hors du paquet public.

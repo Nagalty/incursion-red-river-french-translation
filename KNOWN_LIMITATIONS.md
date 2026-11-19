@@ -1,9 +1,9 @@
 # Limitations connues
 
-- Le catalogue natif du BuildID 26610539 comprend 6 746 identités ; 5 805 ont une valeur française (environ 86,1 % de ce catalogue uniquement). Ce pourcentage ne représente pas la part de tous les textes affichés dans le jeu.
-- Les 941 autres identités ont une valeur vide et s’affichent en anglais.
-- Certains titres d’inventaire et de paramètres, certaines infobulles GCPS, des sous-titres OBSERVER, le bouton `SUBMIT`, l’onglet `Archived` et d’autres éléments peuvent rester en anglais.
-- Des textes peuvent provenir de widgets, d’assets, de messages déjà enregistrés ou d’autres sources hors du catalogue JSON.
-- Le rapport runtime du BuildID 26610539 a indiqué 5 805 textes utilisés et aucune erreur de format. Tous les écrans, missions, objets et sous-titres n’ont pas été testés.
-- Un autre pack ciblant la culture anglaise peut entrer en conflit. Préserve-le avant installation ; ne fusionne pas les packs à l’aveugle.
-- Le PAK Welcome Operator est séparé, facultatif, non inclus et non requis.
+- Le catalogue JSON du BuildID `26761568` comprend 6 798 identités natives. 5 822 ont une valeur française approuvée ; les 976 autres restent vides et s’affichent en anglais.
+- Ce catalogue ne couvre pas nécessairement tous les textes visibles du jeu. Certains peuvent provenir de widgets, d’autres ressources ou de messages déjà enregistrés.
+- La recette groupée a validé le menu, des missions, le fonctionnement de la Base et un démarrage sans crash. Elle ne constitue pas une vérification exhaustive de chaque écran, mission, objet, dialogue ou sous-titre.
+- La langue du jeu doit rester sur `English` pour utiliser la culture JSON `en`.
+- Un autre pack utilisant `Translations\en` peut entrer en conflit. Préserve-le et ne fusionne pas les packs sans vérifier leur origine.
+- Le PAK optionnel Welcome Operator est distinct, facultatif, non inclus et non requis.
+- Cette traduction ne promet pas de couvrir les textes que le système JSON officiel ne permet pas de remplacer.

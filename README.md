@@ -1,36 +1,44 @@
-# Nagalty French Translation — INCURSION: Red River
+# Nagalty French Translation — Incursion: Red River
 
-**Édition JSON V1.1.0 — BuildID de référence : 26610539**
+**Version 1.1.1 JSON — BuildID 26761568**
 
-Traduction française communautaire d’INCURSION: Red River, réalisée par **Nagalty**. La V1.1.0 utilise le système JSON officiel du jeu : aucun UE4SS, FRTranslator ou PAK LOCRES n’est requis. La langue du jeu doit rester réglée sur `English`.
+Traduction française communautaire réalisée par **Nagalty**, créateur de contenu consacré aux jeux immersifs, aux jeux d’extraction, aux jeux tactiques et aux univers post-apocalyptiques.
 
-## Couverture
+- Compatibilité avec le BuildID 26761568.
+- 5 822 traductions françaises approuvées sur 6 798 identités natives.
+- 19 nouvelles traductions et 3 traductions adaptées aux sources modifiées.
+- Conservation du système JSON intégré au jeu.
+- Aucun UE4SS, FRTranslator ou PAK de localisation requis.
+- Installation simplifiée et documentation française actualisée.
 
-Le catalogue natif de référence comprend 6 746 identités, dont 5 805 ont une valeur française approuvée (environ 86,1 % de ce catalogue). Les 941 autres entrées restent vides et s’affichent en anglais. Ce ratio ne mesure pas la couverture de tous les textes visibles dans le jeu. Certains textes proviennent d’autres systèmes et restent hors de cette traduction.
+La traduction reste partielle : certains textes du jeu peuvent encore apparaître en anglais. Les 5 822 valeurs décrivent le catalogue JSON connu, pas la totalité des textes visibles dans le jeu.
 
-Le rapport runtime du BuildID 26610539 a comptabilisé 5 805 textes utilisés et aucune erreur de format. Cela ne signifie pas que chaque écran, mission, objet ou sous-titre a été vérifié.
+## Téléchargement
+
+[Nagalty French Translation 1.1.1 sur Nexus Mods](https://www.nexusmods.com/incursionredriver/mods/278) — Nexus est la source principale de téléchargement. Consulte la description du mod pour l’archive et les dernières informations.
 
 ## Installation et retrait
 
-Archive à télécharger : `NagaltyFrenchTranslation-IRR-1.1.0-JSON.zip`.
+La langue du jeu doit rester réglée sur `English`. Les fichiers JSON de la culture `en` fournissent les valeurs françaises.
 
-- [Installation](INSTALLATION.md)
+- [Installation et mise à jour](INSTALLATION.md)
 - [Désinstallation](DESINSTALLATION.md)
 - [Migration depuis la V1.0.0](MIGRATION_DEPUIS_V1.0.0.md)
 
-Destination : `%LOCALAPPDATA%\Test_C\Saved\Translations\en`. Ne fusionne pas ce dossier à l’aveugle avec un autre pack de culture anglaise ; préserve d’abord l’existant.
+Destination : `%LOCALAPPDATA%\Test_C\Saved\Translations\en`.
 
 ## Documents
 
 - [Historique des modifications](CHANGELOG.md)
 - [Limitations connues](KNOWN_LIMITATIONS.md)
-- [Notes de version V1.1.0](RELEASE_NOTES.md)
+- [Notes de version V1.1.1](RELEASE_NOTES.md)
+- [Empreintes SHA256](SHA256SUMS.txt)
 
-## Nagalty
+## Liens et crédits
 
-Nagalty crée du contenu autour des jeux immersifs, des jeux d’extraction, des jeux tactiques et des univers post-apocalyptiques.
+Nagalty est l’auteur de cette traduction française.
 
-- [Nexus Mods](https://www.nexusmods.com/incursionredriver/mods/278)
+- [Page Nexus](https://www.nexusmods.com/incursionredriver/mods/278)
 - [YouTube](https://www.youtube.com/@Nagalty-YT)
-- [Réseaux et Discord](https://linktr.ee/nagalty)
-- [GitHub](https://github.com/nagalty)
+- [Réseaux sociaux et Discord](https://linktr.ee/nagalty)
+- [GitHub de Nagalty](https://github.com/nagalty)

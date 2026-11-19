@@ -1,26 +1,32 @@
-# Installation — V1.1.0 JSON
+# Installation — V1.1.1 JSON
 
-## Prérequis
+## Compatibilité
 
-INCURSION: Red River, BuildID de référence `26610539`. Le jeu doit rester réglé sur `English` : les fichiers JSON de la culture anglaise affichent les valeurs françaises.
+INCURSION: Red River, BuildID `26761568`. Laisse la langue du jeu sur `English` : le paquet utilise la culture JSON `en` pour afficher les traductions françaises.
 
-## Archive à télécharger
+## Téléchargement et destination
 
-`NagaltyFrenchTranslation-IRR-1.1.0-JSON.zip`
+Télécharge l’archive V1.1.1 depuis [Nexus Mods](https://www.nexusmods.com/incursionredriver/mods/278), source principale du paquet.
 
-## Destination
+Destination : `%LOCALAPPDATA%\Test_C\Saved\Translations\en`.
 
-`%LOCALAPPDATA%\Test_C\Saved\Translations\en`
-
-## Procédure
+## Nouvelle installation
 
 1. Ferme complètement le jeu.
 2. Ouvre `%LOCALAPPDATA%\Test_C\Saved\Translations`.
-3. Si un dossier `en` existe déjà, ne fusionne pas les fichiers et ne les écrase pas. Copie ou déplace le dossier entier hors de `Translations`, puis vérifie qu’il est préservé. Si tu ne peux pas le préserver, arrête l’installation.
-4. Depuis l’archive, copie le dossier `Translations\en` dans `Translations`. Le chemin final doit être `%LOCALAPPDATA%\Test_C\Saved\Translations\en`.
-5. Dans les paramètres du jeu, laisse la langue sur `English`. Ne sélectionne pas Français.
-6. Lance le jeu normalement. Le jeu peut créer `_Report.txt` et `_Todo_*.json` ; ce sont des diagnostics, pas des fichiers du pack.
+3. Si un dossier `en` existe déjà, préserve-le entièrement hors de `Translations`. Ne fusionne pas à l’aveugle un autre pack utilisant cette culture. Arrête-toi si tu ne peux pas préserver l’existant ou si son origine est incertaine.
+4. Depuis l’archive, copie `Translations\en` dans `Translations`. Le chemin final doit être `%LOCALAPPDATA%\Test_C\Saved\Translations\en`.
+5. Dans les paramètres du jeu, laisse la langue sur `English`.
+6. Démarre le jeu normalement.
 
-Ce package ne requiert ni UE4SS, ni FRTranslator, ni PAK. N’installe pas deux packs qui ciblent la culture `en` sans avoir préservé l’autre pack et décidé lequel doit être chargé.
+## Mise à jour depuis la V1.1.0 JSON
 
-Si tu viens de la V1.0.0, suis d’abord [le guide de migration](MIGRATION_DEPUIS_V1.0.0.md).
+1. Ferme le jeu et préserve le dossier `en` existant hors de `Translations`.
+2. Vérifie les empreintes des fichiers du paquet avec `SHA256SUMS.txt`.
+3. Remplace uniquement les fichiers `en_001.json` à `en_034.json` et `_Version.txt` appartenant à Nagalty French Translation.
+4. Garde `_Report.txt`, les fichiers `_Todo_*.json`, les fichiers d’autres packs et tout fichier inconnu.
+5. Laisse la langue du jeu sur `English`.
+
+Le jeu peut créer des rapports et fichiers de diagnostic dans ce dossier. Ils ne font pas partie de la traduction et doivent être préservés.
+
+Cette version n’exige ni UE4SS, ni FRTranslator, ni script Lua, ni PAK de localisation. Le PAK optionnel Welcome Operator est séparé, non inclus et non requis.
