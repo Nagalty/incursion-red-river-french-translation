@@ -1,5 +1,12 @@
 # Historique des modifications
 
+## V1.1.2 — BuildID 27458568
+
+- 8 049 identités, 6 562 traductions approuvées et 1 487 replis anglais.
+- Corrections FIX-001 et titre Recherche des paramètres IA.
+- Recette locale positive sur les écrans observés, avec de l’anglais résiduel en mission.
+- 41 JSON, sans _Version.txt ni UE4SS requis.
+
 ## V1.1.1 — BuildID 26761568 — paquet JSON
 
 - Compatibilité préparée pour le BuildID 26761568.

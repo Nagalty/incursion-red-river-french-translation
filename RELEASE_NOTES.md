@@ -1,22 +1,14 @@
-# Notes de version — V1.1.1 JSON
+# Notes de version — V1.1.2 JSON
 
-**Jeu :** Incursion: Red River
-**BuildID :** `26761568`
-**Culture des fichiers :** `en`
-**Langue à sélectionner dans le jeu :** `English`
-**Téléchargement :** [Nexus Mods — Nagalty French Translation](https://www.nexusmods.com/incursionredriver/mods/278)
+BuildID : 27458568. Culture : en. Langue du jeu : English.
 
-Cette mise à jour adapte le paquet au nouveau catalogue officiel : 6 798 identités réparties dans 34 namespaces. Elle contient 5 822 valeurs françaises approuvées et laisse 976 identités en anglais. Dix-neuf traductions ont été ajoutées et trois ont été réapprouvées après modification de leur source ; 5 800 valeurs antérieures compatibles ont été conservées.
+Le catalogue ciblé comporte 8 049 identités, dont 6 562 traductions approuvées et 1 487 replis anglais. Les corrections comprennent FIX-001 et le titre Recherche dans les paramètres de l’IA.
 
-Le paquet utilise les JSON officiels du jeu. Il ne nécessite ni UE4SS, ni FRTranslator, ni PAK de localisation. Le PAK Welcome Operator demeure un complément séparé, facultatif et non inclus.
-
-La recette groupée validée par Nagalty a vérifié le menu, des missions, le fonctionnement de la Base et un démarrage sans crash. Elle ne valide pas chaque texte du jeu.
+Le paquet utilise les JSON du jeu sans UE4SS ni FRTranslator. La recette humaine a validé les écrans observés. Les missions présentent encore des textes anglais. Les raids complets et les opérations de configurations restent à tester.
 
 ## Crédits
 
-Traduction française communautaire réalisée par Nagalty, créateur de contenu autour des jeux immersifs, d’extraction, tactiques et des univers post-apocalyptiques.
-
 - [Nexus Mods](https://www.nexusmods.com/incursionredriver/mods/278)
-- [YouTube](https://www.youtube.com/@Nagalty-YT)
+- [YouTube](https://www.youtube.com/@Nagalty)
 - [Réseaux sociaux et Discord](https://linktr.ee/nagalty)
 - [GitHub](https://github.com/nagalty)
